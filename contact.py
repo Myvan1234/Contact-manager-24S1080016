@@ -25,6 +25,3 @@ def main():
         else:
             print("Lựa chọn không hợp lệ. Vui lòng chọn lại.")
 
-# Điểm khởi chạy của chương trình
-if __name__ == "__main__":
-    main()

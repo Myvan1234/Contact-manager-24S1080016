@@ -1,0 +1,30 @@
+# Biến toàn cục để lưu trữ danh bạ
+phonebook = [] 
+
+# Hàm mới để thêm liên hệ
+def add_contact():
+    """Nhập tên và số điện thoại, lưu vào danh sách phonebook."""
+    # Nhập thông tin từ người dùng
+    name = input("Nhập Tên liên hệ: ")
+    phone = input("Nhập Số điện thoại: ")
+    
+    # Tạo dictionary theo yêu cầu (ví dụ: {'name': 'Nam', 'phone': '0909123456'})
+    new_contact = {
+        'name': name,
+        'phone': phone
+    }
+    
+    # Thêm vào danh sách toàn cục phonebook
+    phonebook.append(new_contact)
+    
+    print(f"✅ Đã thêm liên hệ '{name}' thành công!")
+
+# ... code hàm main() ...
+# 1. Đảm bảo bạn đang ở nhánh feature/add-contact (Đã xong, hình ảnh xác nhận)
+# $ git checkout feature/add-contact 
+
+# 2. Add (Đưa các thay đổi vào staging area)
+git add contact.py
+
+# 3. Commit (Lưu các thay đổi)
+git commit -m "feat: implement feature 1 add new contact"
